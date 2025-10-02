@@ -1,0 +1,22 @@
+[gold]
+read_verilog -defer -lib -formal ../src/pll.v
+read_verilog ../src/core.v
+read_verilog ../src/chip.v
+prep -top chip
+memory_map
+
+[gate]
+read_verilog -defer -lib -formal ../src/pll.v
+read_verilog ../src/core.v
+read_verilog ../src/chip.v
+
+prep -top chip
+memory_map
+
+[collect *]
+
+
+[strategy sby]
+use sby
+depth 2
+engine smtbmc bitwuzla

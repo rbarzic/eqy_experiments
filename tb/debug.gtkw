@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Thu Oct  2 08:21:21 2025
+[*]
+[dumpfile] "/home/roba/perso/github/eqy_experiments/tb/tb.vcd"
+[dumpfile_mtime] "Thu Oct  2 08:20:53 2025"
+[dumpfile_size] 77419
+[savefile] "/home/roba/perso/github/eqy_experiments/tb/debug.gtkw"
+[timestart] 0
+[size] 2560 1393
+[pos] -1 -1
+*-19.109444 1848000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb.
+[treeopen] tb.U_DUT.
+[sst_width] 343
+[signals_width] 299
+[sst_expanded] 1
+[sst_vpaned_height] 483
+@28
+tb.U_DUT.ref_clk
+tb.U_DUT.pll_clk
+tb.U_DUT.pwm
+@25
+tb.U_DUT.U_CORE.counter_r[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

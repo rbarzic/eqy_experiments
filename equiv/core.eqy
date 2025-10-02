@@ -1,0 +1,17 @@
+[gold]
+read_verilog ../src/core.v
+prep -top core
+memory_map
+
+[gate]
+read_verilog ../src/core.bad.v
+prep -top core
+memory_map
+
+[collect *]
+
+
+[strategy sby]
+use sby
+depth 2
+engine smtbmc bitwuzla
